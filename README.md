@@ -8,7 +8,7 @@
 <p align="center"><b>Office meal ordering, tally and dues, on web, desktop and Android.</b></p>
 
 <p align="center">
-  <a href="https://github.com/Srabon444/meal-flow/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/Srabon444/meal-flow?style=flat-square&label=release"></a>
+  <a href="https://github.com/ashrafulsh/meal-flow/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/ashrafulsh/meal-flow?style=flat-square&label=release"></a>
   <img alt="SvelteKit 2" src="https://img.shields.io/badge/SvelteKit-2-FF3E00?style=flat-square&logo=svelte&logoColor=white">
   <img alt="Supabase Postgres" src="https://img.shields.io/badge/Supabase-Postgres-3FCF8E?style=flat-square&logo=supabase&logoColor=white">
   <img alt="Tauri 2" src="https://img.shields.io/badge/Tauri-2-24C8DB?style=flat-square&logo=tauri&logoColor=white">
@@ -26,7 +26,7 @@
 Office meal ordering, tally and dues, on web, desktop and Android.</b></p>
 
 <p align="center">
-  <a href="https://github.com/Srabon444/meal-flow/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/Srabon444/meal-flow?style=flat-square&label=release"></a>
+  <a href="https://github.com/ashrafulsh/meal-flow/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/ashrafulsh/meal-flow?style=flat-square&label=release"></a>
   <img alt="SvelteKit 2" src="https://img.shields.io/badge/SvelteKit-2-FF3E00?style=flat-square&logo=svelte&logoColor=white">
   <img alt="Supabase Postgres" src="https://img.shields.io/badge/Supabase-Postgres-3FCF8E?style=flat-square&logo=supabase&logoColor=white">
   <img alt="Tauri 2" src="https://img.shields.io/badge/Tauri-2-24C8DB?style=flat-square&logo=tauri&logoColor=white">
